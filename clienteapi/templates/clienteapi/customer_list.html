@@ -1,0 +1,6 @@
+<h1>hola</h1>
+<ul>
+    {% for cliente in clientes %}
+        <li>{{ cliente.customer }} - {{cliente.created_at}} - {{cliente.status}} - {{cliente.total}} - {{cliente.products}}</li>
+    {% endfor %}
+</ul>
